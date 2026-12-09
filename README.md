@@ -5,17 +5,42 @@
 
 <br>
 
-I build web and mobile products end to end, from the database and API to the interface people actually use. Fullstack developer at **ShidiqCorp**, Software Engineering student at **Universitas Gadjah Mada**.
+Shipping real products since **2024**. Multi-tenant POS, a same-day delivery platform, legal case management, ISP billing with router automation, and a handful of systems for schools and local businesses. I work the whole stack: schema and API design, mobile apps, and the interface people actually touch.
+
+**Fullstack Developer** at ShidiqCorp &nbsp;·&nbsp; **Software Engineering** at Universitas Gadjah Mada &nbsp;·&nbsp; **15+ projects** shipped
 
 [Portfolio](https://portfolio.hmdev.biz.id) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/hamdan-maulana-muhammad-a920222b8/) &nbsp;·&nbsp; [GitLab](https://gitlab.com/hamdanmaulanamuhammad)
 
 <br>
 
-#### Stack
+#### Toolbox
+
+<sub><b>LANGUAGES</b></sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=laravel%2Cphp%2Cgo%2Cnextjs%2Creact%2Cvue%2Cflutter%2Ctailwind%2Cpostgres%2Cmysql%2Credis%2Cdocker&theme=dark">
-  <img src="https://skillicons.dev/icons?i=laravel%2Cphp%2Cgo%2Cnextjs%2Creact%2Cvue%2Cflutter%2Ctailwind%2Cpostgres%2Cmysql%2Credis%2Cdocker&theme=light" alt="Laravel, PHP, Go, Next.js, React, Vue, Flutter, Tailwind CSS, PostgreSQL, MySQL, Redis, Docker">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php%2Cgo%2Cts%2Cjs%2Cdart%2Ckotlin%2Cjava%2Cpython&theme=dark">
+  <img src="https://skillicons.dev/icons?i=php%2Cgo%2Cts%2Cjs%2Cdart%2Ckotlin%2Cjava%2Cpython&theme=light" alt="PHP, Go, TypeScript, JavaScript, Dart, Kotlin, Java, Python">
+</picture>
+
+<br><sub><b>FRONTEND &amp; MOBILE</b></sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs%2Creact%2Cvue%2Ctailwind%2Cflutter%2Candroidstudio&theme=dark">
+  <img src="https://skillicons.dev/icons?i=nextjs%2Creact%2Cvue%2Ctailwind%2Cflutter%2Candroidstudio&theme=light" alt="Next.js, React, Vue, Tailwind CSS, Flutter, Android Studio">
+</picture>
+
+<br><sub><b>BACKEND &amp; DATA</b></sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=laravel%2Cpostgres%2Cmysql%2Credis%2Csupabase%2Cfirebase&theme=dark">
+  <img src="https://skillicons.dev/icons?i=laravel%2Cpostgres%2Cmysql%2Credis%2Csupabase%2Cfirebase&theme=light" alt="Laravel, PostgreSQL, MySQL, Redis, Supabase, Firebase">
+</picture>
+
+<br><sub><b>INFRA &amp; TOOLING</b></sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Ckubernetes%2Cnginx%2Clinux%2Cgithubactions%2Cgit%2Cfigma&theme=dark">
+  <img src="https://skillicons.dev/icons?i=docker%2Ckubernetes%2Cnginx%2Clinux%2Cgithubactions%2Cgit%2Cfigma&theme=light" alt="Docker, Kubernetes, Nginx, Linux, GitHub Actions, Git, Figma">
 </picture>
 
 <br><br>
