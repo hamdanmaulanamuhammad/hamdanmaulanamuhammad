@@ -5,9 +5,7 @@
 
 <br>
 
-Shipping real products since **2024**. Multi-tenant POS, a same-day delivery platform, legal case management, ISP billing with router automation, and a handful of systems for schools and local businesses. I work the whole stack: schema and API design, mobile apps, and the interface people actually touch.
-
-**Fullstack Developer** at ShidiqCorp &nbsp;·&nbsp; **Software Engineering** at Universitas Gadjah Mada &nbsp;·&nbsp; **15+ projects** shipped
+I'm Hamdan, a fullstack engineer building business software, logistics platforms, and mobile apps with Laravel, Go, and Flutter. I've been shipping real projects since 2024, currently at **ShidiqCorp** while studying Software Engineering at **Universitas Gadjah Mada**.
 
 [Portfolio](https://portfolio.hmdev.biz.id) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/hamdan-maulana-muhammad-a920222b8/) &nbsp;·&nbsp; [GitLab](https://gitlab.com/hamdanmaulanamuhammad)
 
