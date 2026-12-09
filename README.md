@@ -30,15 +30,15 @@ I'm Hamdan, a fullstack engineer building business software, logistics platforms
 <br><sub><b>BACKEND &amp; DATA</b></sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=laravel%2Cpostgres%2Cmysql%2Credis%2Csupabase%2Cfirebase&theme=dark">
-  <img src="https://skillicons.dev/icons?i=laravel%2Cpostgres%2Cmysql%2Credis%2Csupabase%2Cfirebase&theme=light" alt="Laravel, PostgreSQL, MySQL, Redis, Supabase, Firebase">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=laravel%2Cpostgres%2Cmysql%2Csupabase&theme=dark">
+  <img src="https://skillicons.dev/icons?i=laravel%2Cpostgres%2Cmysql%2Csupabase&theme=light" alt="Laravel, PostgreSQL, MySQL, Supabase">
 </picture>
 
 <br><sub><b>INFRA &amp; TOOLING</b></sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Ckubernetes%2Cnginx%2Clinux%2Cgithubactions%2Cgit%2Cfigma&theme=dark">
-  <img src="https://skillicons.dev/icons?i=docker%2Ckubernetes%2Cnginx%2Clinux%2Cgithubactions%2Cgit%2Cfigma&theme=light" alt="Docker, Kubernetes, Nginx, Linux, GitHub Actions, Git, Figma">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Cnginx%2Clinux%2Cgithubactions%2Cgit%2Cfigma&theme=dark">
+  <img src="https://skillicons.dev/icons?i=docker%2Cnginx%2Clinux%2Cgithubactions%2Cgit%2Cfigma&theme=light" alt="Docker, Nginx, Linux, GitHub Actions, Git, Figma">
 </picture>
 
 <br><br>
