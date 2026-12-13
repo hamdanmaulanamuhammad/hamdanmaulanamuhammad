@@ -9,6 +9,12 @@ I'm Hamdan, a fullstack engineer building business software, logistics platforms
 
 [Portfolio](https://portfolio.hmdev.biz.id) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/hamdan-maulana-muhammad-a920222b8/) &nbsp;·&nbsp; [GitLab](https://gitlab.com/hamdanmaulanamuhammad)
 
+<img src="assets/mlbb-immortal.png" width="40" align="left" alt="Mythical Immortal rank emblem">
+
+<sub>OFF THE CLOCK</sub><br>
+**Mythical Immortal** in Mobile Legends: Bang Bang
+<br clear="left">
+
 <br>
 
 #### Toolbox
@@ -54,13 +60,3 @@ I'm Hamdan, a fullstack engineer building business software, logistics platforms
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hamdanmaulanamuhammad/hamdanmaulanamuhammad/output/snake-dark.svg">
   <img src="https://raw.githubusercontent.com/hamdanmaulanamuhammad/hamdanmaulanamuhammad/output/snake-light.svg" alt="Contribution graph animation" width="100%">
 </picture>
-
-<br>
-
-#### Off the clock
-
-<img src="assets/mlbb-immortal.png" width="56" align="left" alt="Mythical Immortal rank emblem">
-
-**Mythical Immortal** in Mobile Legends: Bang Bang<br>
-<sub>The highest rank in the game.</sub>
-<br clear="left">
