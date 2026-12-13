@@ -9,7 +9,7 @@ I'm Hamdan, a fullstack engineer building business software, logistics platforms
 
 [Portfolio](https://portfolio.hmdev.biz.id) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/hamdan-maulana-muhammad-a920222b8/) &nbsp;·&nbsp; [GitLab](https://gitlab.com/hamdanmaulanamuhammad)
 
-<img src="assets/mlbb-immortal.png" width="40" align="left" alt="Mythical Immortal rank emblem">
+<img src="assets/mlbb-immortal.png" width="56" align="left" alt="Mythical Immortal rank emblem">
 
 <sub>OFF THE CLOCK</sub><br>
 **Mythical Immortal** in Mobile Legends: Bang Bang
